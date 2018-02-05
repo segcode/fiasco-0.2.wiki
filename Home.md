@@ -1,1 +1,3 @@
-Welcome to the fiasco-0.2 wiki!
+Welcome to F.I.A.S.C.O v0.2 project's wiki. This wiki will contain all information regarding the project: it's current development status, open issues, key deadline dates and documentation for already existing solutions.
+
+ 
