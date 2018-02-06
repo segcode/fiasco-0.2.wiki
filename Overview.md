@@ -18,7 +18,7 @@
 | Battery | Lithium | | ![alt text][stagnant] ||
 | Box | Custom made | | ![alt text][indev] | Izzy |
 
-[operational]: https://i.imgur.com/riIULiR.jpg "Operational"
+[operational]: https://i.imgur.com/eHaK4XO.jpg "Operational"
 [indev]: https://i.imgur.com/eAxQaGz.jpg "In development"
 [stagnant]: https://i.imgur.com/9tZOmMz.jpg "Stagnant"
 
