@@ -20,5 +20,5 @@
 
 [operational]: https://i.imgur.com/eHaK4XO.jpg "Operational"
 [indev]: https://i.imgur.com/eAxQaGz.jpg "In development"
-[stagnant]: https://i.imgur.com/9tZOmMz.jpg "Stagnant"
+[stagnant]: https://i.imgur.com/Es5COdc.jpg "Stagnant"
 
