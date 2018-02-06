@@ -4,7 +4,7 @@
 
 **Payload components**
 
-| Component        | Model      |  Status  |
+| Component        | Model      |  Status  | Engineer |
 | ------------- |:-------------:| -----:|
 | GPS sensor      |  |  |
 | Transmitter | |   |
