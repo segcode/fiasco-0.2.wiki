@@ -4,8 +4,15 @@
 
 **Payload components**
 
-| Tables        | Are           | Cool  |
+| Component        | Model      |  Status  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| GPS sensor      |  |  |
+| Transmitter | |   |
+| Temperature sensor |      |    |
+| Accelerometer |   |    |
+| Barometer | | |
+| Serial Camera | | |
+| SD card | | |
+| GoPro camera | | |
+| Phone | | |
+ 
