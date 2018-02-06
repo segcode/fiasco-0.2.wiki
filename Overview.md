@@ -4,17 +4,20 @@
 
 **Payload components**
 
-| Component        | Model      |  Status  | Engineer |
-| ------------- |:-------------| :-----: | -------:| 
-| GPS sensor      |  |  | |
-| Transmitter | |   ||
-| Temperature sensor |      |    ||
-| Accelerometer |   |    ||
-| Barometer | | ||
-| Serial Camera | | ||
-| SD card | | ||
-| GoPro camera | | ||
-| Phone | | ||
-| Battery | | | |
-| Box | | ||
+| Component        | Model      |  Wiki Page | Status  | Engineer |
+| :------------- |:-------------| :---------- |:-----: | :-------:| 
+| GPS sensor      |  || ![alt text][indev] | |
+| Transmitter | |   | ![alt text][operational] | |
+| Temperature sensor |     | |    ||
+| Accelerometer |  | |    ||
+| Barometer | || ||
+| Serial Camera | || ||
+| SD card | | |||
+| GoPro camera | GoPro HD2-14 || ||
+| Phone | | |||
+| Battery | | | ||
+| Box | | |||
+
+[operational]: https://i.imgur.com/riIULiR.jpg "Operational"
+[indev]: https://i.imgur.com/ZhLSs3c.jpg "In development"
  
