@@ -19,6 +19,6 @@
 | Box | Custom made | | ![alt text][indev] | Izzy |
 
 [operational]: https://i.imgur.com/riIULiR.jpg "Operational"
-[indev]: https://i.imgur.com/B2J3Y2S.jpg "In development"
+[indev]: https://i.imgur.com/eAxQaGz.jpg "In development"
 [stagnant]: https://i.imgur.com/9tZOmMz.jpg "Stagnant"
 
