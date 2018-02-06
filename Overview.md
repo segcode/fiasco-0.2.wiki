@@ -15,5 +15,6 @@
 | SD card | | ||
 | GoPro camera | | ||
 | Phone | | ||
+| Battery | | | |
 | Box | | ||
  
