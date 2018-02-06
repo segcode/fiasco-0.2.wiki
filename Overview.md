@@ -20,6 +20,5 @@
 
 [operational]: https://i.imgur.com/riIULiR.jpg "Operational"
 [indev]: https://i.imgur.com/ZhLSs3c.jpg "In development"
-[stagnant]: http://svgur.com/i/5RF.svg "Stagnant"
- 
-<img src="http://svgur.com/i/5RF.svg" width="100%" height="144">
+[stagnant]: https://i.imgur.com/9tZOmMz.jpg "Stagnant"
+
