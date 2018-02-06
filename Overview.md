@@ -5,14 +5,15 @@
 **Payload components**
 
 | Component        | Model      |  Status  | Engineer |
-| ------------- |:-------------:| -----:|
-| GPS sensor      |  |  |
-| Transmitter | |   |
-| Temperature sensor |      |    |
-| Accelerometer |   |    |
-| Barometer | | |
-| Serial Camera | | |
-| SD card | | |
-| GoPro camera | | |
-| Phone | | |
+| ------------- |:-------------| :-----: | -------:| 
+| GPS sensor      |  |  | |
+| Transmitter | |   ||
+| Temperature sensor |      |    ||
+| Accelerometer |   |    ||
+| Barometer | | ||
+| Serial Camera | | ||
+| SD card | | ||
+| GoPro camera | | ||
+| Phone | | ||
+| Box | | ||
  
