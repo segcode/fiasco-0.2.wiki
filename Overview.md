@@ -9,13 +9,13 @@
 | GPS sensor      | uBLOX MAX-M8Q SAW/LNA Breakout With Sarantel Antenna || ![alt text][operational] | Johannes |
 | Transmitter | RadioMetrix NTZ2B-434.075-10 |   | ![alt text][indev] | Josh, Martynas |
 | Temperature sensor | DS18B20 ??? | |  ![alt text][indev]  | Kareem |
-| Accelerometer |MPU-6050 Accelerometer + Gyro (GY-521)  | |   ![alt text][stagnant] ||
-| Barometric Pressure/Temperature/ Altitude Sensor | BMP180  || ![alt text][stagnant] ||
+| Accelerometer |MPU-6050 Accelerometer + Gyro (GY-521)  | |   ![alt text][indev] | Leon |
+| Barometric Pressure/Temperature/ Altitude Sensor | BMP180  || ![alt text][indev]| Leon |
 | Serial Camera | Uart TTL Serial JPEG Color Camera Module 640x480 Pixels || ![alt text][indev] | Leon |
 | SD card | SunFounder SD Card Module | | ![alt text][indev] | Johannes |
-| GoPro camera | GoPro HD2-14 || ![alt text][stagnant] ||
-| Phone | Doogee X5 | | ![alt text][stagnant] ||
-| Battery | Lithium | | ![alt text][stagnant] ||
+| GoPro camera | GoPro HD2-14 || ![alt text][indev] | Daniel |
+| Phone | Doogee X5 | | ![alt text][indev] | Paul |
+| Battery | Lithium | | ![alt text][indev] | Izzy |
 | Box | Custom made | | ![alt text][indev] | Izzy |
 
 [operational]: https://i.imgur.com/eHaK4XO.jpg "Operational"
