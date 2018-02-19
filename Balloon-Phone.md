@@ -1,0 +1,1 @@
+The phone we are using in the balloon is a DOOGEE X5. It has a 5" screen with a MTK6580 Quad Core 1.3GHz processor and 1GB of RAM.
