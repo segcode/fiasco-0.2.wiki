@@ -1,5 +1,7 @@
 # Transport Protocol
 
+**Note**: This page applies to the data link layer/layer2 protocol. It is independent from the implementation of the actual RF modulation, for the latter see the transmitter wiki page.
+
 As we're attempting to transmit live camera data, a more efficient transport protocol than last year's text-based version is needed.
 
 A simple binary protocol for the data link layer could use simple bit stuffing and preambles to implement framing and to support multiple frametypes, e.g. GPS data, raw camera data, IMU data.
