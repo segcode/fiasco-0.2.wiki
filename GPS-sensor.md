@@ -88,5 +88,5 @@ boolean getUBX_ACK(uint8_t *MSG) {
 
 ## Docs
 
-[official wiki] (https://ukhas.org.uk/guides:ublox8?s[]=ublox)
-[ublox tutorial](https://ava.upuaut.net/?p=738)
+[official wiki](https://ukhas.org.uk/guides:ublox8?s[]=ublox)  
+[ublox tutorial](https://ava.upuaut.net/?p=738)  
