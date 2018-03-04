@@ -6,7 +6,7 @@
 
 | Component        | Model      |  Wiki Page | Status  | Engineer(s) |
 | :------------- |:-------------| :---------- |:-----: | :-------:| 
-| GPS sensor      | uBLOX MAX-M8Q SAW/LNA Breakout With Sarantel Antenna || ![alt text][operational] | Johannes |
+| GPS sensor      | [uBLOX MAX-M8Q SAW/LNA Breakout With Sarantel Antenna](GPS-sensor) || ![alt text][operational] | Johannes |
 | Transmitter | RadioMetrix NTX2B-434.075-10 |   | ![alt text][indev] | Josh, Martynas |
 | Temperature sensor | DS18B20 ??? | |  ![alt text][indev]  | Kareem |
 | Accelerometer | [MPU-6050 Accelerometer + Gyro](MPU6050)  | |   ![alt text][indev] | Leon |
