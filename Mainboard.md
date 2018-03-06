@@ -1,3 +1,7 @@
+## Update
+
+During the last Design Day we decided to use [mbed](https://os.mbed.com) on an MAX32630FTHR platform ([board info](http://www.farnell.com/datasheets/2236347.pdf?_ga=2.45479213.847554569.1520338928-293370892.1519122054), [on farnell/element14](http://uk.farnell.com/maxim-integrated-products/max32630fthr/pegasus-brd-wearable-medical-fitness/dp/2723406?st=max32630fthr)), as this allows using a RTOS (Threading, resilience against crashing tasks, simpler concurrency).
+
 # Mainboard for FIASCO
 
 Based on out current plans, the HAB's mainboard will have to process and transmit the following data:
