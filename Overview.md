@@ -11,7 +11,7 @@
 | Temperature sensor | DS18B20 ??? | |  ![alt text][indev]  | Kareem |
 | Accelerometer | [MPU-6050 Accelerometer + Gyro](MPU6050)  | |   ![alt text][operational] | Leon |
 | Barometric Pressure/Temperature/ Altitude Sensor | [BMP180](BMP180)  || ![alt text][operational]| Leon |
-| Serial Camera | Uart TTL Serial JPEG Color Camera Module 640x480 Pixels || ![alt text][indev] | Leon |
+| Serial Camera | Uart TTL Serial JPEG Color Camera Module 640x480 Pixels || ![alt text][operational] | Leon |
 | SD card | SunFounder SD Card Module | | ![alt text][indev] | Johannes |
 | Mainboard | [Mainboard/RFC](Mainboard) | | ![alt text][operational] | all |
 | Transport Layer protocol/ TX data encoding | [RFC](Transport_Protocol) | | ![alt text][indev] | Leon |
