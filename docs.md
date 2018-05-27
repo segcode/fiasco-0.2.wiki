@@ -18,3 +18,10 @@ Build: register for mbed online ide, press compile, download binary file
 * image capture: every 3 minutes, task: VC76xx.c/h
 * data transmission: pwmTx.h/cpp (encoding) and main.cpp (retrieve data from queue)
 * other data acquisition tasks: acquirei2cdata/, displayData/, gpsTask.h/cpp, acquireDHT/
+
+## TODO
+
+* try adjusting camera baud rate to reduce image corruption. See BufferedSerial/
+* check if GPS is working, add parsing for glonass data?
+* upload new firmware version to mainboard
+
